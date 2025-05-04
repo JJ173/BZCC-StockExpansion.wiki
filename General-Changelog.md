@@ -1,0 +1,7 @@
+- Reduced intensity of red splash screen when you take damage.
+- Scavengers / Harvesters have been tweaked. This means that there's hopefully less chance that they will drive into buildings and get stuck.
+- New option to enable subtitles.
+- Removed initial delay of scrap income when Scavengers deploy. 
+- Service Trucks will now repair each other automatically when idle.
+- New Graphics Pre-set Option.
+- New Main Menu Design.
