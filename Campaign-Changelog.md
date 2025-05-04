@@ -246,7 +246,7 @@
 - Fixed the main objective to check that the Hauler is carrying the Power Crystal when it reaches the Alchemator.
 - Changed Scion Dropships to team 0 so they don't appear on the radar.#
 ---
-### Scion05 (An Unlikely Rescue):
+### Scion05 (An Unlikely Rescue)
 - AAN will no longer steal pools outside of their base.
 - AAN colour has been changed to blue.
 - Added attacks from Braddock against the AAN base.
@@ -259,7 +259,7 @@
 - Updated terrain so Braddock's treaded units can only use the bridge to attack the AAN.
 - Upon the destruction of the bridge, Braddock will only be able to use hover units to attack the AAN.
 --- 
-### Scion06 (The AAN):
+### Scion06 (The AAN)
 - Added allied Royal Scion base controlled by Yelena. 
 - Added Major Manson to Royal Scion base.
 - Added pool locations from Scion05 map.
