@@ -8,4 +8,5 @@ This wiki contains all up-to-date information about the mod. Any changes and fea
 3. [General Changes](https://github.com/JJ173/BZCC-StockExpansion/wiki/General-Changelog)
 4. [Instant Action 2.0](https://github.com/JJ173/BZCC-StockExpansion/wiki/Instant-Action-Changelog)
 
+# Discord
 Want to reach out or keep track of live updates for this mod? Come and check us out in the Battlezone [Discord Server](https://discord.gg/zTQ9P6C).
