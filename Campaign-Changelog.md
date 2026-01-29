@@ -205,10 +205,21 @@
 - CC111100 units will attack if a patrol discovers the player.
 ---
 ### Scion01 (Transformation)
+- Added Cooke's old ISDF ship to the mission to link back to ISDF14 (Fanning the Fire).
 - Changed Shabayev's name from "Shabayev" to "Yelena" to match Scion naming.
 - ISDF attacks on the player base have been moved to spawn out of the map.
 - Attacks have been buffed and now vary based on difficulty.
 - Removed small delays between Shabayev's audio at the start of the mission.
+- Yelena is now using "Royal Scion" ships.
+- Fixed a bug where the player could build another structure to fulfil the objective to re-power the Kiln.
+- Removed a failure condition if the player lost the Hauler that was carrying to Power Crystal. This is redundant as the player can build a new Hauler at their base.
+- Significantly reduced time between warnings when the player is taking too long to complete objectives.
+- Delta Squad will now patrol the player's base after the player is given the task to escort the Hauler to the dropships.
+- Enemies that guard the route for the Hauler are now spawned in at the start of the mission instead of half-way through.
+- Added explosives to trigger the landslide cutscene.
+- Rebel Sentry (Amini) now looks at the rockslide during the cutscene where John is investigating.
+- Added 2 Sentries and 2 Guardians to meet John with the Power Crystal
+- Reduced landslide pilot distance trigger from 125 meters to 100 meters
 ---
 ### Scion02 (Ambush)
 - Mission has been given a complete overhaul.
@@ -264,3 +275,10 @@
 - Added Major Manson to Royal Scion base.
 - Added pool locations from Scion05 map.
 - Redesigned Rebel Scion Hauler retreat path so that it now leaves the map, and will fail the mission if allowed to escape.
+- Removed failure if the Power Plants / Factory dies before they are fully repaired. Instead, a player is now free to rebuild them instead of repair them if they wish.
+- Allied Royal Scion turrets will be sent to help defend the player base.
+- Allied Royal Sentries will be sent to help defend the player base. Their loadouts will change based on the difficulty of the game.
+- Improved Rebel Scion convoy formation.
+- Added logic to trigger the Rebel Scion convoy to attack the player if the player gets too close to the Scion Hauler as well as the first Rebel scout.
+- Rebel Scion convoy units will attack the closest player when they discover that the base has been destroyed.
+- Added logic to have the Rebel Scion convoy escorts act smarter and defend the Hauler.
