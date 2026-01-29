@@ -282,3 +282,4 @@
 - Added logic to trigger the Rebel Scion convoy to attack the player if the player gets too close to the Scion Hauler as well as the first Rebel scout.
 - Rebel Scion convoy units will attack the closest player when they discover that the base has been destroyed.
 - Added logic to have the Rebel Scion convoy escorts act smarter and defend the Hauler.
+- Braddock now uses smarter AI to attack the player (this includes convoys, time-based attacks, weapons.)
