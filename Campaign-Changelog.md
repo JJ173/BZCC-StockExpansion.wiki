@@ -204,22 +204,38 @@
 - Scion teams will now construct full bases.
 - CC111100 units will attack if a patrol discovers the player.
 ---
-### Scion01 (Transformation)
-- Added Cooke's old ISDF ship to the mission to link back to ISDF14 (Fanning the Fire).
+### Scion01 (Transformation) - NEW!
+- Complete Overhaul and Rewrite of Scion Mission 1:
+	- Stage 1: Transformation Cutscene
+	- Stage 2: Yelena sends Alpha Wing to scout for ISDF while she teaches John the basics of the Scion tech tree (Lungs and Morphing).
+	- Stage 3: Yelena patrols the perimeter as John builds up the Scion base.
+	- Stage 4: Alpha Wing meets a tragic end after stumbling into the ISDF.
+	- Stage 5: Coordinates from Alpha Wing are marked. John is tasked with destroying the ISDF base and capturing the power crystal.
 - Changed Shabayev's name from "Shabayev" to "Yelena" to match Scion naming.
-- ISDF attacks on the player base have been moved to spawn out of the map.
-- Attacks have been buffed and now vary based on difficulty.
-- Removed small delays between Shabayev's audio at the start of the mission.
 - Yelena is now using "Royal Scion" ships.
-- Fixed a bug where the player could build another structure to fulfil the objective to re-power the Kiln.
-- Removed a failure condition if the player lost the Hauler that was carrying to Power Crystal. This is redundant as the player can build a new Hauler at their base.
 - Significantly reduced time between warnings when the player is taking too long to complete objectives.
-- Delta Squad will now patrol the player's base after the player is given the task to escort the Hauler to the dropships.
-- Enemies that guard the route for the Hauler are now spawned in at the start of the mission instead of half-way through.
-- Added explosives to trigger the landslide cutscene.
-- Rebel Sentry (Amini) now looks at the rockslide during the cutscene where John is investigating.
-- Added 2 Sentries and 2 Guardians to meet John with the Power Crystal
-- Reduced landslide pilot distance trigger from 125 meters to 100 meters
+- Improved ISDF AIPs.
+- Added more Gun Towers to the ISDF base.
+- ISDF AI will now actively capture empty pools and loose scrap.
+- Moved Power Crystal to behind the enemy base to prevent accidental destruction.
+- Added ISDF Tug which is placed next to Power Crystal to make it appear as if it has been transported.
+- Added punishment logic if the player strays too far from Yelena when Alpha Wing is scouting.
+- Stopped Alpha Wing from highlighting units when they are Scouting for ISDF.
+- Changed pre-placed scrap lifespan from short to permanent.
+- Added birds.
+- Added scripted Jak Killers.
+- Renamed Power Crystal from "Power" to "Power Source".
+- Smarter ISDF AI. They will now protect pools with Gun Towers, use APCs as recon patrols, and use the new CPU manager for certain mechanics.
+- On Medium / Hard - The Enemy Tug will attempt to flee with the Power Crystal once the enemy Recycler has been destroyed.
+- Added two new tech view objects to the pre-mission UI. This now shows:
+	- Scion Matriarch.
+	- Scion Power Lung.
+	- Scion Sentry.
+- Enemy units will only engage Yelena if no other valid targets are available. E.G. if they are shot by something else when shooting Yelena, they will switch their targets.
+- Enemy units (specifically Tanks, Scouts, and Missile Scouts) have a small chance of getting upgraded weapons depending on difficulty. Chances:
+	- Easy: 15%
+	- Medium: 30%
+	- Hard: 45%
 ---
 ### Scion02 (Ambush)
 - Mission has been given a complete overhaul.
@@ -234,52 +250,6 @@
 - ISDF base will send attacks after being alerted during the second phase of the mission.
 - ISDF base will rebuild destroyed power.
 - ISDF base will now dispatch turrets to keep map control.
---- 
-### Scion03 (Crystals)
-- Added Yelena to the mission.
-- Rotated ISDF Factory to stop units from getting stuck.
-- Improved ISDF AIP.
-- Removed scripted attack waves and replaced them with attacks from the AIP.
-- Added more Gun Towers to the ISDF base.
-- ISDF AI will now actively capture empty pools and loose scrap.
-- Moved paths for some scripted spawns so they aren't visible to the player.
-- Added punishment logic if the player strays too far from Yelena when Alpha Wing is scouting.
-- Moved Power Crystal to behind the enemy base to prevent accidental destruction.
-- Added ISDF Tug which is placed next to Power Crystal to make it appear as if it has been transported.
---- 
-### Scion04 (Escort)
-- Re-added taunt voice line from Rebel Scouts when you fight them.
-- Reduced warning times from initial Rebel Scouts so they won't wait for the player for too long.
-- Pre-placed ISDF units will now look at the player instead of random directions.
-- Fixed logical issue with Power Crystal objective. The mission would only fail if the Power Crystal was destroyed before the Rebels attacked the Hauler during the cutscene. This has been changed so that the mission will fail if the Power Crystal dies in any circumstance.
-- Added logic to move the Scout/Sabre pairs if their partner is sniped.
-- Removed patrols that were driving over lava and damaging themselves.
-- Fixed the main objective to check that the Hauler is carrying the Power Crystal when it reaches the Alchemator.
-- Changed Scion Dropships to team 0 so they don't appear on the radar.#
+- Small update to the Scout that "discovers" your base. It will engage the target that shoots it before trying to retreat. It will only retreat after the its target has been destroyed. This is after some feedback that the original behaviour didn't give the player enough time to react.
+- Reduced Scout detection radius from 175 meters to 150 meters.
 ---
-### Scion05 (An Unlikely Rescue)
-- AAN will no longer steal pools outside of their base.
-- AAN colour has been changed to blue.
-- Added attacks from Braddock against the AAN base.
-- Added Major Manson to the AAN base.
-- Added Manson's Friendly Fire dialogue.
-- Mission will no longer fail if the player goes to the AAN base early.
-- New logic for the bridge objective has been added. Instead of the player running out of time, Braddock will send attacks over the bridge that increase in intensity to defeat the AAN.
-- Improved Braddock's attacks against the player.
-- Dialogue from Manson is no longer triggered randomly. He will only announce losses to his base when his buildings are destroyed.
-- Updated terrain so Braddock's treaded units can only use the bridge to attack the AAN.
-- Upon the destruction of the bridge, Braddock will only be able to use hover units to attack the AAN.
---- 
-### Scion06 (The AAN)
-- Added allied Royal Scion base controlled by Yelena. 
-- Added Major Manson to Royal Scion base.
-- Added pool locations from Scion05 map.
-- Redesigned Rebel Scion Hauler retreat path so that it now leaves the map, and will fail the mission if allowed to escape.
-- Removed failure if the Power Plants / Factory dies before they are fully repaired. Instead, a player is now free to rebuild them instead of repair them if they wish.
-- Allied Royal Scion turrets will be sent to help defend the player base.
-- Allied Royal Sentries will be sent to help defend the player base. Their loadouts will change based on the difficulty of the game.
-- Improved Rebel Scion convoy formation.
-- Added logic to trigger the Rebel Scion convoy to attack the player if the player gets too close to the Scion Hauler as well as the first Rebel scout.
-- Rebel Scion convoy units will attack the closest player when they discover that the base has been destroyed.
-- Added logic to have the Rebel Scion convoy escorts act smarter and defend the Hauler.
-- Braddock now uses smarter AI to attack the player (this includes convoys, time-based attacks, weapons.)
