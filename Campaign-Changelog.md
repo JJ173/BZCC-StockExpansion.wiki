@@ -197,12 +197,16 @@
 ---
 ### ISDF16 (Hole in One)
 - Added a second Healer to the Titan attacks.
-- Added CC111100 patrols to the surface.
+- Added CC111100 patrols to the surface. CC111100 units will attack if a patrol discovers the player.
 - Added new CC222200 Gun Towers to the surface.
 - Added Royal Scions
 - Scion attack frequency is now determined by difficulty.
 - Scion teams will now construct full bases.
-- CC111100 units will attack if a patrol discovers the player.
+---
+### ISDF17 (Core) - In Progress
+- Added a "Supply Transport" to balance player health and ammo supply issues. Service Pods will appear after a short duration based on difficulty (40 on hard, 30 on medium, 20 on easy).
+- Renamed Core Gun Towers from "Turret" to "CC222200".
+- CC111100 loadouts will change based on difficulty. (Gauss on hard, Ion Gun on medium, Core Laser on easy).
 ---
 ### Scion01 (Transformation) - NEW!
 - Complete Overhaul and Rewrite of Scion Mission 1:
